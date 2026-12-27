@@ -29,7 +29,3 @@ Quem paga a compra inteira pode dividir a despesa igualmente ou definir valores 
 | Testes | Vitest para conferir regras de negócio |
 
 O projeto tem uso pessoal. Este repositório documenta o funcionamento e preserva o código-fonte e a base financeira em ambiente privado.
-
----
-
-[Nicholas Leal](https://github.com/nicholasgdml) · [Speak Yourself](https://github.com/nicholasgdml/speak-yourself) · [Dev Studio](https://github.com/nicholasgdml/dev-studio)
