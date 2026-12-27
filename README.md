@@ -2,6 +2,17 @@
 
 **Quanto vai sobrar até o próximo pagamento?** Criei o Orbia para responder a essa pergunta sem precisar somar mentalmente aluguel, faturas e parcelas toda vez que abro o aplicativo do banco.
 
+*Capturas da versão de demonstração de novembro de 2026. Todos os valores e lançamentos são fictícios.*
+
+![Saldos com projeção de fim de mês, menor saldo previsto e movimentações diárias](saldos.png)
+
+<details>
+<summary>Ver as faturas e as parcelas por cartão</summary>
+
+![Duas compras de outubro com parcelas de R$ 300 e R$ 480 na fatura de novembro](cartoes.png)
+
+</details>
+
 ![Projeção de saldo de dois mil para mil reais após aluguel e fatura](fluxo.svg)
 
 *Exemplo fictício de projeção diária. Os diagramas ilustram as regras do sistema.*
